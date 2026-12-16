@@ -15,7 +15,7 @@ Cache reads at $0.003–0.006 per 1M tokens are what make repeated context nearl
 ## Install
 
 ```bash
-npx skills add <owner>/china-model-router
+npx skills add chinamodelwire/china-model-router
 ```
 
 Or copy [`SKILL.md`](SKILL.md) into your agent's skills directory (Claude Code, Codex, Cursor, etc.).
