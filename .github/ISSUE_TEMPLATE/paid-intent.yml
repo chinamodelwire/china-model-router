@@ -1,0 +1,29 @@
+name: Paid intent vote
+description: Vote for a paid China Model Wire product
+title: "[Paid intent]: "
+labels: ["paid-intent"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for voting. This helps decide what to build next. Pick one option below.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Which paid product would you pay for?
+      description: Pick one.
+      options:
+        - "$15/mo — weekly China AI brief (price moves, new models, outages, policy)"
+        - "$29/mo — weekly-updated model/pricing/latency data service (CSV/JSON)"
+        - Both
+        - Neither
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Optional. What would make this worth paying for?
+      placeholder: Tell us what you need...
+    validations:
+      required: false
