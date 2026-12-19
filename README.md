@@ -29,14 +29,14 @@ Or copy [`SKILL.md`](SKILL.md) into your agent's skills directory (Claude Code, 
 
 No measured latency or quality scores are claimed — this is a pricing snapshot, not a benchmark.
 
-## Which paid layer would you actually use? (vote)
+## Paid layer
 
-We're building **China Model Wire** — live probes of Chinese model APIs (latency, success rate, concurrency caps, price/silent-swap alerts). Two formats on the table; tell us which you'd pay for:
+**China Model Wire** pricing is one-time — no subscription:
 
-- **$15/mo brief** — weekly English brief: what changed, ship/skip verdicts, cost tables → [sample issue](https://chinamodelwire.substack.com/p/china-model-wire-free-sample-issue?utm_source=github&utm_medium=skill&utm_campaign=intent15)
-- **$29/mo data service** — queryable live data (MCP/API): daily price, latency, success rate, limits, change alerts → [register interest](https://chinamodelwire.substack.com/?utm_source=github&utm_medium=skill&utm_campaign=intent29)
+- **$15 one-time — one-page deployment brief**: a one-page brief for deploying a Chinese model API, with ship/skip verdicts and cost tables → [sample issue](https://chinamodelwire.substack.com/p/china-model-wire-free-sample-issue?utm_source=github&utm_medium=skill&utm_campaign=intent15)
+- **$29 one-time — version-diff data**: version-diff data on Chinese model APIs → [register interest](https://chinamodelwire.substack.com/?utm_source=github&utm_medium=skill&utm_campaign=intent29)
 
-Or open an issue with the **paid-intent** template and pick one. Votes decide what we build first.
+Or open an issue with the **paid-intent** template and pick one.
 
 ## License
 
