@@ -1,5 +1,5 @@
 model,provider,input_usd_per_1m,cached_input_usd_per_1m,output_usd_per_1m,context,agent_profile_10m_in_80pct_cache_2m_out_usd,notes
-Qwen3.7-Flash,Alibaba,0.03,,0.13,256K,0.56,<=32K tier; cheapest list
+Qwen3.7-Flash,Alibaba,0.03,0.006,0.13,256K,0.37,<=32K tier; implicit cache hit = 20% of input (Alibaba rule); cheapest list
 Doubao Seed 2.0 Mini,ByteDance,0.0298,0.006,0.298,256K,0.7,
 Hunyuan Hy4 Flash,Tencent,0.07,0.003,0.281,1M,0.73,1M free tokens/model new TokenHub acct to Dec 31
 MiMo-V2.6-Flash,Xiaomi,0.14,0.0028,0.28,1M,0.86,MOPD variant halved Dec 3
@@ -12,7 +12,7 @@ MiMo-V2.6-Pro,Xiaomi,0.435,0.0036,0.87,1M,2.64,Batch -50%; cache near-free
 DeepSeek V4.1 Flash (peak),DeepSeek,0.3,0.006,1.2,1M,3.05,Off-peak half price 01-04/06-10 UTC weekdays peak; silent switch to 1214 build Dec 14
 ERNIE 5.5 Flash Preview,Baidu,0.298,0.0298,1.19,1M,3.21,"Peak list CNY2/8, promo -50%, off-peak half again"
 Hunyuan Hy4,Tencent,0.834,0.042,2.5,1M,7.0,50% off until Dec 31 2026 Beijing -> $0.417/$1.25
-Qwen3.7-Plus,Alibaba,0.4,,1.6,1M,7.2,<=256K tier; >256K $1.20/$4.80
+Qwen3.7-Plus,Alibaba,0.4,0.08,1.6,1M,4.64,<=256K tier; >256K $1.20/$4.80; implicit cache hit = 20% of input
 MiniMax-M4,MiniMax,0.8,0.05,3.1,1M,8.2,Released Dec 3 2026
 Step 5,StepFun,1.0,0.1,2.7,1M,8.2,GA Dec 1; limits by top-up tier
 DeepSeek V4 Pro (peak),DeepSeek,1.32,0.044,3.96,1M,10.91,Off-peak $0.66/$1.98
