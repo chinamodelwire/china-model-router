@@ -6,7 +6,7 @@ Headline prices lie. For an agent loop (10M input tokens at 80% cache + 2M outpu
 
 | Model | Agent-profile cost |
 |---|---|
-| Qwen3.7-Flash | $0.56 |
+| Qwen3.7-Flash | $0.37  |
 | Doubao Seed 2.0 Mini | $0.70 |
 | Hunyuan Hy4 Flash | $0.73 |
 
