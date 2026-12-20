@@ -17,7 +17,7 @@ Data snapshot: `models-2026-12-15.csv` — 23 models, vendor list prices per 1M 
 
 ## Worked examples (snapshot math, verified against the CSV)
 
-- Agent profile, 10M input at 80% cache + 2M output: Qwen3.7-Flash $0.56, Doubao Seed 2.0 Mini $0.70, Hunyuan Hy4 Flash $0.73. Cache reads at $0.003–0.006/M are what make repeated context nearly free.
+- Agent profile, 10M input at 80% cache + 2M output: Qwen3.7-Flash $0.37, Doubao Seed 2.0 Mini $0.70, Hunyuan Hy4 Flash $0.73. Cache reads at $0.003–0.006/M are what make repeated context nearly free.
 - Flagship reasoning on a budget: MiniMax-M4 ($0.80/$3.10) and Step 5 ($1.00/$2.70) undercut Kimi K3.1 Pro ($2.00/$10.00) by 3–4× on output.
 - Time-of-day arbitrage: DeepSeek off-peak is half price; ERNIE 5.5 Flash stacks promo and off-peak. Schedule batch jobs, don't just batch them.
 
